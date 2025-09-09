@@ -1,0 +1,30 @@
+.btn-contact {
+  background: #ffffff;        
+  color: #2563eb;             
+  padding: 12px 32px;         
+  border-radius: 9999px;       
+  font-weight: 600;            
+  display: inline-block;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.btn-contact:hover {
+background-color: #0b2cc0; 
+}
+
+.font-bold.font-bold {
+    font-weight: bolder;
+}
+
+.text-center{
+
+  text-align: left;
+
+}
+.about-image{
+
+  transform: scale(1.05); 
+  opacity: 0.9;          
+}
